@@ -1,6 +1,6 @@
 cask "relaybox" do
-  version "1.1.1"
-  sha256 "e59c5c50590ac90fa59ed94c472fbfee99e3a9e229eb17649adaf43c1cea5b3e"
+  version "1.1.2"
+  sha256 "aada44d620cb3cee0b63d9ef0101aebc648bb787932153b444953e801934831c"
 
   url "https://github.com/WombatFirst220/relaybox/releases/download/v#{version}/Relaybox-#{version}.zip"
   name "Relaybox"
